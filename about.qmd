@@ -1,0 +1,12 @@
+---
+title: "About <span style='color: #009EB8; font-style: italic'>Commonplace</span>"
+---
+
+This is a place for me to compose and share structured reflections that emerge during my PhD studies. My PhD research unpicks the category of the 'local', specifically examining how different humanitarians use this idea and translate their different conceptions of localness amongst themselves to political and social effect.
+
+Here I will collect my thoughts on the books I read, share essays on the topics I'm thinking through, and try to recognise the personality and art that goes into academia. Rather than a typical PhD/academic blog, I intend this to be more of a living, but still polished, notebook. While this will be a useful resource for me, I also hope that, in making this work public, a handful of others with similar interests or perspectives might glean something helpful, or be prompted to share something of their own.
+
+![*Patio*, by Eliseu Meifrèn i Roig](images/EliseuPatio.jpg){width=85% fig-align="center"}
+
+{{< pagebreak >}}
+The name <span style='color: #009EB8; font-style: italic'>Commonplace</span> comes from the old practice of keeping 'commonplace books', where ideas, quotes, and observations encountered in reading and daily life would be collected for writing, study, and reflection. It also evokes a number of ideas central to my PhD project: space and the everyday. Defining localness is often regarded as an issue of common sense; who or what is local is merely a question of place and belonging. 'Local knowledge' is that which is in some way rooted in 'local space', emerging through everyday practice. The name speaks to both the intention of this site and calls to mind some of the important notions that will comprise its contents.

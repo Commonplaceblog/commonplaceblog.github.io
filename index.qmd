@@ -1,0 +1,10 @@
+---
+title: "Most recent posts on <span style='color: #009EB8; font-style: italic'>Commonplace</span>"
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  fields: [image, title, description]
+  image-align: left
+---

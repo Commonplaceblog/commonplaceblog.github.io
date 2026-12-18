@@ -1,0 +1,23 @@
+{
+  "index.qmd": {
+    "index.html": "91a676cb"
+  },
+  "about.qmd": {
+    "about.html": "061a9c15"
+  },
+  "posts/Commonplace-Blog-Introduction/index.qmd": {
+    "index.html": "69fe9eba"
+  },
+  "posts/Ordinary-Affects/index.qmd": {
+    "index.html": "cd903377"
+  },
+  "templates/general-post-template.qmd": {
+    "general-post-template.html": "e82921be"
+  },
+  "posts/Book-Ordinary Affects/index.qmd": {
+    "index.html": "e9d2d75b"
+  },
+  "templates/index.qmd": {
+    "index.html": "0ccaed44"
+  }
+}

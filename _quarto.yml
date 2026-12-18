@@ -1,0 +1,26 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Commonplace"
+  navbar:
+    right:
+      - text: "About"
+        href: about.qmd
+      - icon: github
+        href: https://github.com/
+
+bibliography: references.bib
+suppress-bibliography: true
+csl: chicago-fullnote-bibliography.csl
+
+format:
+  html:
+    theme:
+      - litera
+      - styles/custom.scss
+    toc: false
+
+
+
