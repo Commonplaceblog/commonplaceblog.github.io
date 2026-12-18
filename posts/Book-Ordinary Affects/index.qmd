@@ -1,6 +1,6 @@
 ---
 title: "Book notes: Kathleen Stewart on Ordinary Affects"
-date: "2026-12-27"
+date: "2026-12-18"
 description: "Kathleen Stewart, *Ordinary Affects*, Durham: Duke University Press, 2007."
 categories:
   - Books
